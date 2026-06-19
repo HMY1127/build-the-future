@@ -1,0 +1,162 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e5]:
+      - navigation [ref=e7]:
+        - generic [ref=e8]:
+          - link [ref=e9] [cursor=pointer]:
+            - /url: /
+            - img [ref=e11]
+          - img [ref=e16] [cursor=pointer]
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - heading "build the future with Creght." [level=1] [ref=e25]
+        - generic [ref=e26]:
+          - paragraph [ref=e27]: 我们是一个
+          - paragraph [ref=e28]: 集创意、策划、设计、营销于
+          - paragraph [ref=e29]: 一体的创新团队
+      - generic [ref=e30]:
+        - img [ref=e33]
+        - paragraph [ref=e35]: Scroll Down
+    - generic [ref=e38]:
+      - generic [ref=e41]: "01"
+      - generic [ref=e45]: Our Story
+    - generic [ref=e48]:
+      - heading "Our Story" [level=2] [ref=e50]
+      - generic [ref=e51]:
+        - heading "致力于为国内外品牌和企业提供极致的数字创意服务，为重塑新一代互联网用户体验，我们的奇思妙想帮助企业率先触摸未来。我们的工作永远以客户为中心，从策略、创意、设计，到可扩展的品牌数字化、商务、移动和数字平台，我们愿始终于合作客户并肩作战，联合创新，共同实现价值。" [level=3] [ref=e53]
+        - link "查看更多" [ref=e54] [cursor=pointer]:
+          - /url: /about
+          - paragraph [ref=e56]: 查看更多
+    - generic [ref=e63]:
+      - generic [ref=e66]: "02"
+      - generic [ref=e70]: Our Feature
+    - generic [ref=e72]:
+      - heading "Our features" [level=2] [ref=e74]
+      - generic [ref=e76]:
+        - generic [ref=e80]:
+          - generic [ref=e81]:
+            - heading "以业务为核心的设计" [level=3] [ref=e83]
+            - paragraph [ref=e85]: 我们所做的一切都是为了实现您战略目标，从本质上讲，我们的设计使您的业务成功的有效方式
+          - link "联系我们" [ref=e86] [cursor=pointer]:
+            - /url: /contact
+            - paragraph [ref=e88]: 联系我们
+        - generic [ref=e94]:
+          - generic [ref=e95]:
+            - paragraph [ref=e97]: 超出客户预期
+            - paragraph [ref=e99]: 我们所做的一切都是为了实现您战略目标，从本质上讲，我们的设计使您的业务成功的有效方式
+          - link "联系我们" [ref=e100] [cursor=pointer]:
+            - /url: /contact
+            - paragraph [ref=e102]: 联系我们
+        - generic [ref=e108]:
+          - generic [ref=e109]:
+            - paragraph [ref=e111]: 深入研究密切沟通
+            - paragraph [ref=e113]: 我们所做的一切都是为了实现您战略目标，从本质上讲，我们的设计使您的业务成功的有效方式
+          - link "联系我们" [ref=e114] [cursor=pointer]:
+            - /url: /contact
+            - paragraph [ref=e116]: 联系我们
+    - generic [ref=e121]:
+      - generic [ref=e124]: "03"
+      - generic [ref=e128]: Our Services
+    - generic [ref=e130]:
+      - generic [ref=e131]:
+        - heading "Our Services" [level=2] [ref=e133]
+        - link "合作咨询" [ref=e134] [cursor=pointer]:
+          - /url: /contact
+          - paragraph [ref=e136]: 合作咨询
+      - generic [ref=e137]:
+        - generic [ref=e143] [cursor=pointer]:
+          - generic [ref=e144]:
+            - generic [ref=e146]: 01/
+            - heading "广告创意策划" [level=5] [ref=e148]
+          - generic [ref=e150]: 支持的，并且我们推荐你这样做，当你需要升级时我们会为你按天折算需要支付的费用。
+        - generic [ref=e160] [cursor=pointer]:
+          - generic [ref=e161]:
+            - generic [ref=e163]: 02/
+            - heading "品牌官网设计" [level=5] [ref=e165]
+          - generic [ref=e167]: 支持的，并且我们推荐你这样做，当你需要升级时我们会为你按天折算需要支付的费用。
+        - generic [ref=e177] [cursor=pointer]:
+          - generic [ref=e178]:
+            - generic [ref=e180]: 03/
+            - heading "品牌策划" [level=5] [ref=e182]
+          - generic [ref=e184]: 支持的，并且我们推荐你这样做，当你需要升级时我们会为你按天折算需要支付的费用。
+        - generic [ref=e194] [cursor=pointer]:
+          - generic [ref=e195]:
+            - generic [ref=e197]: 04/
+            - heading "用户体验设计" [level=5] [ref=e199]
+          - generic [ref=e201]: 支持的，并且我们推荐你这样做，当你需要升级时我们会为你按天折算需要支付的费用。
+    - generic [ref=e208]:
+      - generic [ref=e211]: "04"
+      - generic [ref=e215]: Our Work
+    - generic [ref=e217]:
+      - heading "Our Work" [level=2] [ref=e219]
+      - generic [ref=e251]:
+        - link "合作咨询" [ref=e252] [cursor=pointer]:
+          - /url: /contact
+          - paragraph [ref=e254]: 合作咨询
+        - link "查看所有案例" [ref=e255] [cursor=pointer]:
+          - /url: /works
+          - paragraph [ref=e257]: 查看所有案例
+    - generic [ref=e260]:
+      - generic [ref=e263]: "05"
+      - generic [ref=e267]: News
+    - generic [ref=e269]:
+      - generic [ref=e270]:
+        - heading "News" [level=2] [ref=e272]
+        - link "更多新闻" [ref=e273] [cursor=pointer]:
+          - /url: /news
+          - paragraph [ref=e275]: 更多新闻
+      - generic [ref=e276]:
+        - link "符号主义擅长知识推理、联结主义擅长知识建模、行为主义擅长感知+行动 合作出现的这种自适应机制。但是限于时代和科技发展，行为主义直到上世纪末，随着智能控制与机器人逐渐兴起才引起重视 查看详情" [ref=e277] [cursor=pointer]:
+          - /url: /news/nv
+          - generic [ref=e281]:
+            - generic [ref=e283]: 符号主义擅长知识推理、联结主义擅长知识建模、行为主义擅长感知+行动
+            - generic [ref=e285]: 合作出现的这种自适应机制。但是限于时代和科技发展，行为主义直到上世纪末，随着智能控制与机器人逐渐兴起才引起重视
+            - paragraph [ref=e288]: 查看详情
+        - link "多种 AIGC 技术相关的专业名词（如深度学习、神经网络、生成式对抗网络等） 虽然此时图灵已经从理论角度给出了机器拥有智能的可能性，但 AI 正式发展成一门专业学科则是在 1956 年的达特茅斯会议，在这次会议上 查看详情" [ref=e291] [cursor=pointer]:
+          - /url: /news/nu
+          - generic [ref=e295]:
+            - generic [ref=e297]: 多种 AIGC 技术相关的专业名词（如深度学习、神经网络、生成式对抗网络等）
+            - generic [ref=e299]: 虽然此时图灵已经从理论角度给出了机器拥有智能的可能性，但 AI 正式发展成一门专业学科则是在 1956 年的达特茅斯会议，在这次会议上
+            - paragraph [ref=e302]: 查看详情
+        - link "即将一种模态的内容转换成另一种模态，例如将文本描述转换为图像 应用层则是在文本、音频、图像、视频四类模态的基础上，发展出了策略生成和跨模态生成，并在金融、数据分析、设计等多个行业实现了商业应用 查看详情" [ref=e305] [cursor=pointer]:
+          - /url: /news/nt
+          - generic [ref=e309]:
+            - generic [ref=e311]: 即将一种模态的内容转换成另一种模态，例如将文本描述转换为图像
+            - generic [ref=e313]: 应用层则是在文本、音频、图像、视频四类模态的基础上，发展出了策略生成和跨模态生成，并在金融、数据分析、设计等多个行业实现了商业应用
+            - paragraph [ref=e316]: 查看详情
+    - generic [ref=e324]:
+      - generic [ref=e325]:
+        - link [ref=e326] [cursor=pointer]:
+          - /url: mQCiLGelTKV
+        - paragraph [ref=e329]: Copyright -2024creght.com
+      - generic [ref=e330]:
+        - generic [ref=e331]:
+          - generic [ref=e332]:
+            - paragraph [ref=e334]: 业务邮箱
+            - paragraph [ref=e336]: business@creght.com
+          - generic [ref=e338]:
+            - paragraph [ref=e340]: 业务联系（微信）
+            - paragraph [ref=e342]: creght888
+        - generic [ref=e345]:
+          - generic [ref=e346]:
+            - paragraph [ref=e348]: 028-80808080
+            - paragraph [ref=e350]: 成都市天府广场88号#808
+          - paragraph [ref=e352]: "#808.NO.88 Tiianfu Guangchang.Chengdu.China"
+          - generic [ref=e353]:
+            - link [ref=e354] [cursor=pointer]:
+              - /url: //x.com
+              - img [ref=e356]
+            - img [ref=e361]
+            - img [ref=e367]
+  - link "用 Creght 画网站" [ref=e370] [cursor=pointer]:
+    - /url: https://www.creght.cn
+    - img "用 Creght 画网站" [ref=e372]
+    - img [ref=e374]
+  - link "使用此模板" [ref=e376] [cursor=pointer]:
+    - /url: https://creght.cn/project?newProjectFrom=mQCiLFPqpQi
+    - img [ref=e377]
+    - text: 使用此模板
+  - generic [ref=e380]:
+    - text: 技术支持：
+    - link "Creght" [ref=e381] [cursor=pointer]:
+      - /url: https://www.creght.cn
